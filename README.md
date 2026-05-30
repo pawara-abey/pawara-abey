@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Pawara Abey 👋
 
-<!--
-**pawara-abey/pawara-abey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
+- 🏫 Undergraduate at SLIIT
+- 📚 BSc (Hons) in Data Science
+- 💻 Passionate about Java & Web Development
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat&logo=mysql&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+| Project | Description | Tech |
+|---|---|---|
+| [Taxi Booking System](link) | Web app for taxi booking management | Spring Boot, MySQL |
+
+## 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pawara-abey&show_icons=true&theme=dark)
