@@ -14,9 +14,14 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
 ## 🚀 Projects
+
 | Project | Description | Tech |
 |---|---|---|
-| [Taxi Booking System](link) | Web app for taxi booking management | Spring Boot, MySQL |
+| [🚕 Taxi Booking System](https://github.com/pawara-abey/TaxiBookingSystem) | Web app for taxi & cab service booking with Admin and Customer roles | Java, Spring Boot, MySQL, Thymeleaf |
+
+---
 
 ## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pawara-abey&show_icons=true&theme=dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pawara-abey&show_icons=true&theme=dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pawara-abey&layout=compact&theme=dark&hide_border=true)
